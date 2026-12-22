@@ -17,7 +17,7 @@ fbq('track','ViewContent',{content_name:'Pão de Queijo Recheado',value:9.90,cur
 :root{--vin:#7a1f2b;--vin2:#4f1220;--mo:#3b1f14;--sv:#6b4a3a;--ou:#f2a51a;--cr:#fff8ee;--cr2:#fdebd3;--vd:#1f7a45}
 *{box-sizing:border-box;margin:0;padding:0}
 body{font-family:Nunito,system-ui,sans-serif;color:var(--mo);background:var(--cr);font-size:18px;line-height:1.5}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 h1,h2,h3{font-family:"Baloo 2",Nunito,system-ui,sans-serif;line-height:1.05;color:var(--vin)}
 h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:12px}
@@ -139,74 +139,156 @@ footer{background:var(--vin2);color:#f5d9c8;text-align:center;font-size:13.5px;p
  .sticky{display:flex}
 }
 @media(max-width:420px){.dor .cards{grid-template-columns:1fr}}
+
+/* blocos novos */
+.hero .g{display:block}
+.hero .tx{display:grid;grid-template-columns:1fr 1.05fr;column-gap:34px;align-items:center}
+.hero .tx>*{grid-column:1}
+.hero .tx .mock{grid-column:2;grid-row:1/span 6}
+.hero .tx .btn{justify-self:start}
+.hero .bul{list-style:none;margin:0 0 20px;display:grid;gap:8px}
+.hero .bul li{padding-left:30px;position:relative;font-weight:700;font-size:17px}
+.hero .bul li:before{content:"✓";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--vd);color:#fff;font-size:13px;display:grid;place-items:center}
+.hero .sub{font-size:19px;color:var(--sv);margin-bottom:16px;max-width:540px}
+.mec .g{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
+.mec .g>div{background:#fff;border-radius:20px;padding:22px;box-shadow:0 8px 24px rgba(122,31,43,.08);text-align:left}
+.mec .n{width:46px;height:46px;border-radius:50%;background:var(--vin);color:#fff;font:800 24px "Baloo 2",Nunito,sans-serif;display:grid;place-items:center;margin-bottom:10px}
+.mec b{display:block;font:800 22px "Baloo 2",Nunito,sans-serif;color:var(--vin);line-height:1.15;margin-bottom:4px}
+.mec p{font-size:16px;color:var(--sv)}
+.ad .g{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px;text-align:left}
+.ad .col{border-radius:20px;padding:22px 22px 12px}
+.ad .an{background:#fff;border:2px solid #f0cfcf}.ad .dp{background:#e8f6ee;border:2px solid #9ed6b4}
+.ad h3{font-size:24px;margin-bottom:10px}.ad .an h3{color:#a33}.ad .dp h3{color:#14632f}
+.ad li{list-style:none;padding:0 0 10px 28px;position:relative;font-size:16.5px}
+.ad .an li:before{content:"✗";position:absolute;left:4px;color:#c33;font-weight:900}
+.ad .dp li:before{content:"✓";position:absolute;left:4px;color:var(--vd);font-weight:900}
+.amp .nums{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.amp .nums div{background:var(--vin);color:#fff;border-radius:18px;padding:18px 10px}
+.amp .nums b{display:block;font:800 40px "Baloo 2",Nunito,sans-serif;color:#ffc94a;line-height:1}
+.amp .nums span{font-size:14.5px}
+.qe .g{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px;text-align:left}
+.qe .g div{background:#fff;border-radius:18px;padding:20px;box-shadow:0 6px 18px rgba(122,31,43,.07);border-left:5px solid var(--ou)}
+.qe b{display:block;font:800 20px "Baloo 2",Nunito,sans-serif;color:var(--vin);line-height:1.15;margin-bottom:4px}
+.qe p{font-size:15.5px;color:var(--sv)}
+.pos .g{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px;text-align:left}
+.pos .g>div{background:#fff;border-radius:18px;padding:18px;box-shadow:0 6px 18px rgba(122,31,43,.07)}
+.pos .n{font:800 30px "Baloo 2",Nunito,sans-serif;color:var(--ou);line-height:1}
+.pos b{display:block;color:var(--vin);font-size:17px;margin:4px 0 2px}.pos p{font-size:15px;color:var(--sv)}
+.of .mk{max-width:340px;margin:6px auto 4px}
+@media(max-width:860px){
+ .hero{padding:20px 0 28px}
+ .hero h1{font-size:33px;margin:4px 0 8px}
+ .hero .sub{font-size:16px;margin-bottom:8px}
+ .hero .tx{display:flex;flex-direction:column}
+ .hero .tx .mock{max-width:300px;width:100%;margin:0 auto 8px}
+ .hero .bul{gap:3px;margin-bottom:12px}.hero .bul li{font-size:15px}
+ .hero .btn{width:100%;text-align:center}
+ .mec .g,.ad .g,.qe .g{grid-template-columns:1fr}
+ .amp .nums,.pos .g{grid-template-columns:1fr 1fr}
+ .of{padding:20px 18px}.of .pr{font-size:60px;margin:6px 0 0}.of li{padding:5px 0 5px 28px;font-size:15px}.of ul{margin-bottom:12px}.of .mk{max-width:220px}
+}
 </style>
 </head>
 <body>
 
 <header class="hero"><div class="wrap g">
- <div>
-  <span class="k">20 para assar · 20 para congelar · feito em casa</span>
+ <div class="tx">
+  <span class="k">20 para assar · 20 para congelar</span>
   <h1>Pão de queijo recheado <em>que não abre no forno</em></h1>
-  <p class="l">40 receitas ilustradas, com massa no ponto, recheio firme e o passo a passo para congelar em pacote. Para o lanche da família ou para vender por encomenda.</p>
-  <a class="btn" href="#oferta">Ver as 40 receitas por R$ 9,90</a>
-  <ul class="ck"><li>Para quem nunca fez</li><li>Sem equipamento profissional</li><li>Doces e salgados</li></ul>
+  <p class="sub">Uma massa base no ponto, recheio firme e o passo a passo ilustrado para assar na hora ou congelar em pacote.</p>
+  <div class="mock m1"><img src="img/mockup.webp" alt="Guia Pão de Queijo Recheado no tablet, no celular e impresso" width="1400" height="1100" fetchpriority="high"></div>
+  <ul class="bul">
+   <li>40 receitas salgadas e doces</li>
+   <li>Recheio que não vaza na emenda</li>
+   <li>Congela cru e assa direto do freezer</li>
+   <li>Ficha de custo para saber quanto cobrar</li>
+  </ul>
+  <a class="btn" href="#prova">Ver as páginas por dentro</a>
  </div>
- <div class="mock"><img src="img/mockup.webp" alt="Guia Pão de Queijo Recheado no tablet, no celular e impresso" width="1400" height="1100" fetchpriority="high"></div>
 </div></header>
-
-<div class="strip"><div class="wrap g">
- <div><b>20</b><span>receitas para assar</span></div>
- <div><b>20</b><span>receitas para congelar</span></div>
- <div><b>1 massa</b><span>base que serve para todas</span></div>
- <div><b>R$ 9,90</b><span>pagamento único</span></div>
-</div></div>
 
 <section class="dor"><div class="wrap c">
  <span class="k">Antes de começar</span>
  <h2>Recheado parece fácil até a primeira fornada</h2>
- <p class="s">Quase todo mundo que tenta em casa esbarra em um destes quatro problemas. O guia mostra a causa e o jeito certo em cada página.</p>
+ <p class="s">Quase todo mundo que tenta em casa esbarra em um destes quatro problemas.</p>
  <div class="cards">
-  <div><i>💥</i><b>O recheio vazou</b><p>Ferveu no forno e saiu pela emenda, deixando a assadeira toda queimada.</p></div>
+  <div><i>💥</i><b>O recheio vazou</b><p>Ferveu no forno e saiu pela emenda, queimando a assadeira.</p></div>
   <div><i>🫓</i><b>A massa rachou</b><p>Na hora de fechar a bolinha, ela abriu e o recheio ficou aparecendo.</p></div>
   <div><i>🥶</i><b>Saiu achatado do freezer</b><p>Descongelou antes de assar e o pão perdeu a forma.</p></div>
-  <div><i>🤔</i><b>Não sabe quanto cobrar</b><p>Vendeu para a vizinha e no fim não sabia se tinha sobrado alguma coisa.</p></div>
+  <div><i>🤔</i><b>Não sabe quanto cobrar</b><p>Vendeu para a vizinha e no fim não sabia se sobrou alguma coisa.</p></div>
  </div>
- <div class="vira">Todos têm solução simples: ponto da massa, recheio gelado, congelar cru e fazer a conta do lote.</div>
 </div></section>
 
-<section class="jeitos"><div class="wrap c">
- <span class="k">Dois jeitos de usar as receitas</span>
- <h2>Quentinho na hora ou em pacote no freezer</h2>
- <p class="s">A mesma massa serve para os dois. Você escolhe o que combina com a sua rotina.</p>
+<section class="amo" id="prova"><div class="wrap c">
+ <span class="k" style="color:#ffc94a">Veja por dentro</span>
+ <h2>Página ilustrada, <em>não texto corrido</em></h2>
+ <p class="s">Ingredientes em quadros, passo a passo numerado e o erro que mais acontece com a solução ao lado. Arraste e toque para ampliar.</p>
+ <div class="pgs">
+  <figure data-src="img/p1.jpg"><img src="img/p1.jpg" alt="Página A massa base" width="1240" height="1754" loading="lazy"><figcaption>A massa base</figcaption></figure>
+  <figure data-src="img/p2.jpg"><img src="img/p2.jpg" alt="Página Recheio que não vaza" width="1240" height="1754" loading="lazy"><figcaption>Recheio que não vaza</figcaption></figure>
+  <figure data-src="img/p3.jpg"><img src="img/p3.jpg" alt="Página Congelar para vender" width="1240" height="1754" loading="lazy"><figcaption>Congelar para vender</figcaption></figure>
+ </div>
+</div></section>
+
+<section class="mec"><div class="wrap c">
+ <span class="k">Por que dá certo</span>
+ <h2>O segredo está em 3 detalhes</h2>
+ <p class="s">Não é receita difícil. É acertar três pontos que quase ninguém explica.</p>
  <div class="g">
-  <div class="cd t1"><div class="ilu" id="ilu1"></div><div class="tx"><span class="k">01 · Para assar</span><h3>Recheado e douradinho</h3><p>Para o café da tarde, uma visita ou encomendas de fim de semana. 20 receitas com recheios que derretem por dentro.</p></div></div>
-  <div class="cd t2"><div class="ilu" id="ilu2"></div><div class="tx"><span class="k">02 · Para congelar</span><h3>Pacote pronto para assar</h3><p>Modele, congele e guarde. Assa direto do freezer, sem descongelar. 20 receitas pensadas para aguentar o congelamento.</p></div></div>
+  <div><div class="n">1</div><b>Massa no ponto</b><p>Polvilho escaldado e o último ovo aos poucos. A massa enrola lisa e segura o recheio.</p></div>
+  <div><div class="n">2</div><b>Recheio firme e gelado</b><p>Uma colher de chá, sempre frio. Ele não ferve nem escapa pela emenda.</p></div>
+  <div><div class="n">3</div><b>Congelar cru</b><p>Bolinhas separadas até firmar, depois no pacote. Assa direto do freezer, sem achatar.</p></div>
  </div>
 </div></section>
 
-<section class="sab"><div class="wrap c">
- <span class="k">Alguns dos sabores do guia</span>
- <h2>Do frango cremoso ao chocolate</h2>
- <p class="s">Cada sabor vem com a quantidade de recheio, o ponto certo e o cuidado para não vazar.</p>
+<section class="ad" style="background:var(--cr2)"><div class="wrap c">
+ <h2>Do jeito de sempre ou com o guia</h2>
+ <div class="g">
+  <div class="col an"><h3>Tentando sozinha</h3><ul><li>Receita da internet sem ponto da massa</li><li>Recheio cremoso que vaza no forno</li><li>Descongela e o pão sai achatado</li><li>Preço no chute</li></ul></div>
+  <div class="col dp"><h3>Com o guia</h3><ul><li>Uma massa base que serve para as 40 receitas</li><li>Quantidade e textura certa de cada recheio</li><li>Congela cru e assa direto do freezer</li><li>Ficha de custo do lote antes de vender</li></ul></div>
+ </div>
+</div></section>
+
+<section class="amp sab"><div class="wrap c">
+ <span class="k">O tamanho do guia</span>
+ <h2>40 receitas, do frango cremoso ao chocolate</h2>
+ <div class="nums">
+  <div><b>20</b><span>para assar</span></div>
+  <div><b>20</b><span>para congelar</span></div>
+  <div><b>1</b><span>massa base para todas</span></div>
+  <div><b>2</b><span>tipos: salgado e doce</span></div>
+ </div>
  <div class="grid" id="sab"></div>
 </div></section>
 
-<section class="amo" id="amostra"><div class="wrap c">
- <span class="k" style="color:#ffc94a">Veja por dentro</span>
- <h2>Página ilustrada, <em>não texto corrido</em></h2>
- <p class="s">Cada página tem ingredientes em quadros, o passo a passo numerado e o erro que mais acontece com a solução ao lado. Toque para ampliar.</p>
- <div class="pgs">
-  <figure data-src="img/p1.jpg"><img src="img/p1.jpg" alt="Página A massa base"><figcaption>A massa base</figcaption></figure>
-  <figure data-src="img/p2.jpg"><img src="img/p2.jpg" alt="Página Recheio que não vaza"><figcaption>Recheio que não vaza</figcaption></figure>
-  <figure data-src="img/p3.jpg"><img src="img/p3.jpg" alt="Página Congelar para vender"><figcaption>Congelar para vender</figcaption></figure>
+<section class="jeitos"><div class="wrap c">
+ <span class="k">Na sua rotina</span>
+ <h2>Quentinho na hora ou em pacote no freezer</h2>
+ <p class="s">A mesma massa serve para os dois. Você escolhe o que combina com o seu dia.</p>
+ <div class="g">
+  <div class="cd t1"><div class="ilu" id="ilu1"></div><div class="tx"><span class="k">Para assar</span><h3>Café da tarde e encomenda</h3><p>Para o lanche dos filhos, uma visita ou as encomendas do fim de semana, saindo douradinho do forno.</p></div></div>
+  <div class="cd t2"><div class="ilu" id="ilu2"></div><div class="tx"><span class="k">Para congelar</span><h3>Pacote pronto no freezer</h3><p>Faz num dia, congela e assa quando precisar. Ou entrega o pacote para o cliente assar em casa.</p></div></div>
  </div>
 </div></section>
 
-<section class="calc"><div class="wrap g">
+<section class="qe"><div class="wrap c">
+ <span class="k">Para quem é</span>
+ <h2>Feito para você se...</h2>
+ <div class="g">
+  <div><b>Nunca fez pão de queijo</b><p>O guia começa pela massa base, com desenho de cada etapa.</p></div>
+  <div><b>Quer variar o lanche de casa</b><p>Salgados e doces para o café da tarde e para os filhos.</p></div>
+  <div><b>Quer vender por encomenda</b><p>Pacote congelado, etiqueta e a conta do custo de cada unidade.</p></div>
+  <div><b>Já faz, mas o recheio vaza</b><p>A regra do recheio firme e o jeito certo de fechar a bolinha.</p></div>
+  <div><b>Tem pouco tempo</b><p>Faz um lote grande, congela e assa só o que for usar.</p></div>
+  <div><b>Não tem equipamento</b><p>Panela, tigela e o forno comum de casa bastam.</p></div>
+ </div>
+</div></section>
+
+<section class="calc" style="background:var(--cr2)"><div class="wrap g">
  <div>
-  <span class="k">Antes de aceitar a primeira encomenda</span>
-  <h2>Saiba quanto custa cada pão</h2>
-  <p class="s">O guia traz a ficha de custo do lote: você anota o que gastou no mercado e descobre o custo de cada unidade. Faça um teste aqui com os seus números.</p>
+  <span class="k">Ficha de custo incluída</span>
+  <h2>Saiba quanto custa cada pão antes de vender</h2>
+  <p class="s">Você anota o que gastou no mercado e o guia mostra o custo de cada unidade. Teste aqui com os seus números.</p>
  </div>
  <div class="bx">
   <div class="row"><div><label for="cg">Gasto do lote (R$)</label><input id="cg" type="number" inputmode="decimal" value="40" min="0" step="0.5"></div>
@@ -216,65 +298,72 @@ footer{background:var(--vin2);color:#f5d9c8;text-align:center;font-size:13.5px;p
  </div>
 </div></section>
 
-<section class="vem" style="background:var(--cr2)"><div class="wrap c">
- <span class="k">O que você recebe</span>
- <h2>Tudo em um guia só</h2>
+<section class="vem"><div class="wrap c">
+ <span class="k">O que muda para você</span>
+ <h2>Cada parte do guia resolve um problema</h2>
  <div class="lst" style="text-align:left">
-  <div class="it"><i>🧀</i><div><b>A massa base no ponto</b><p>Medidas, escaldo do polvilho e o sinal de que a massa está pronta para rechear.</p></div></div>
-  <div class="it"><i>🔥</i><div><b>20 receitas para assar</b><p>Salgadas e doces, com a quantidade de recheio de cada uma.</p></div></div>
-  <div class="it"><i>❄️</i><div><b>20 receitas para congelar</b><p>Recheios que aguentam o freezer e o tempo certo de forno direto do congelado.</p></div></div>
-  <div class="it"><i>🥄</i><div><b>Recheio que não vaza</b><p>A regra do recheio firme e gelado, e como fechar a bolinha sem abrir.</p></div></div>
-  <div class="it"><i>📦</i><div><b>Pacote e etiqueta</b><p>Como ensacar sem grudar e o que escrever na etiqueta de cada pacote.</p></div></div>
-  <div class="it"><i>🧾</i><div><b>Ficha de custo do lote</b><p>Para anotar os gastos e saber o custo de cada unidade antes de vender.</p></div></div>
+  <div class="it"><i>🧀</i><div><b>Massa base no ponto</b><p>Você para de perder fornada com massa mole ou rachada.</p></div></div>
+  <div class="it"><i>🥄</i><div><b>Guia do recheio</b><p>O recheio fica dentro do pão, e não na assadeira.</p></div></div>
+  <div class="it"><i>❄️</i><div><b>Congelamento passo a passo</b><p>Faz uma vez e tem pão de queijo pronto a semana toda.</p></div></div>
+  <div class="it"><i>📦</i><div><b>Pacote e etiqueta</b><p>Seu congelado sai com cara de produto caprichado.</p></div></div>
+  <div class="it"><i>🧾</i><div><b>Ficha de custo</b><p>Você sabe quanto gastou antes de dizer o preço.</p></div></div>
+  <div class="it"><i>📱</i><div><b>PDF ilustrado</b><p>Abre no celular na cozinha ou imprime e cola na geladeira.</p></div></div>
  </div>
 </div></section>
 
 <section class="ofb" id="oferta"><div class="wrap c">
- <span class="k">Acesso na hora</span>
- <h2>40 receitas por menos que um pacote de polvilho e queijo</h2>
  <div class="of">
   <span class="pl">PÃO DE QUEIJO RECHEADO</span>
-  <div class="pr"><small>R$</small>9,90</div>
-  <div class="un">Pagamento único · Pix ou cartão</div>
+  <div class="mk"><img src="img/mockup.webp" alt="Guia completo do Pão de Queijo Recheado" width="1400" height="1100" loading="lazy"></div>
   <ul>
    <li>Massa base ilustrada, passo a passo</li>
-   <li>20 receitas para assar</li>
-   <li>20 receitas para congelar</li>
+   <li>20 receitas para assar e 20 para congelar</li>
    <li>Guia do recheio que não vaza</li>
    <li>Congelamento, pacote e etiqueta</li>
    <li>Ficha de custo do lote</li>
-   <li>PDF para o celular ou para imprimir</li>
   </ul>
-  <a class="btn buy" href="#oferta">Quero começar a primeira fornada</a>
-  <div class="sec">🔒 Compra segura · acesso enviado na hora no seu e-mail</div>
+  <div class="pr"><small>R$</small>9,90</div>
+  <div class="un">Pagamento único · Pix ou cartão</div>
+  <!-- [CONFIRMAR: link do checkout Wiapy em const CHECKOUT] --><a class="btn buy" href="#oferta">Quero começar a primeira fornada</a>
+  <div class="sec">🔒 Compra segura · garantia de 7 dias</div>
  </div>
- <div class="bmp">No pagamento você também pode levar <b>Recheios Doces</b> e a <b>Calculadora de Preço com Etiquetas</b>, se quiser. É opcional.</div>
 </div></section>
 
 <section class="gar"><div class="wrap">
- <div class="bx"><div class="selo"><div><b>7</b>DIAS</div></div><div><h3>Garantia de 7 dias</h3><p>Abra o guia e faça a primeira receita. Se em até 7 dias achar que não é para você, peça o reembolso e devolvemos o valor pago.</p></div></div>
+ <div class="bx"><div class="selo"><div><b>7</b>DIAS</div></div><div><h3>Garantia de 7 dias</h3><p>Abra o guia e faça a primeira receita. Se em até 7 dias achar que não é para você, peça o reembolso pela plataforma de pagamento e o valor é devolvido.</p></div></div>
+</div></section>
+
+<section class="pos" style="background:var(--cr2)"><div class="wrap c">
+ <span class="k">Depois da compra</span>
+ <h2>Como você recebe</h2>
+ <div class="g">
+  <div><div class="n">1</div><b>Pague no Pix ou cartão</b><p>No Pix a aprovação é na hora.</p></div>
+  <div><div class="n">2</div><b>Receba no e-mail</b><p>O acesso chega no e-mail que você usou na compra.</p></div>
+  <div><div class="n">3</div><b>Abra o guia</b><p>No celular ou no computador, quando quiser.</p></div>
+  <div><div class="n">4</div><b>Faça a massa base</b><p>É a primeira página, e serve para todas as receitas.</p></div>
+ </div>
 </div></section>
 
 <section class="faq"><div class="wrap">
  <h2 class="c" style="margin-bottom:24px">Perguntas frequentes</h2>
  <details><summary>Nunca fiz pão de queijo. Consigo?</summary><p>Sim. O guia começa pela massa base, com desenhos de cada etapa e o sinal de que o ponto está certo.</p></details>
  <details><summary>Preciso de batedeira ou forno especial?</summary><p>Não. Dá para fazer só com panela, tigela e o forno comum de casa.</p></details>
- <details><summary>Posso fazer só para a família?</summary><p>Pode. As receitas servem tanto para o lanche de casa quanto para quem quer vender por encomenda.</p></details>
- <details><summary>O congelado dura quanto tempo?</summary><p>O guia mostra como congelar cru, embalar e etiquetar com a data. O tempo de validade depende da higiene, do recheio e do seu freezer, por isso o guia ensina a anotar e controlar cada lote.</p></details>
- <details><summary>É curso em vídeo?</summary><p>Não. É um guia digital ilustrado em PDF, para ler no celular ou imprimir e deixar na cozinha.</p></details>
- <details><summary>Como recebo?</summary><p>Logo depois do pagamento, o acesso chega no seu e-mail. No Pix a liberação é na hora.</p></details>
+ <details><summary>Posso fazer só para a família?</summary><p>Pode. As receitas servem para o lanche de casa e para quem quer vender por encomenda.</p></details>
+ <details><summary>O congelado dura quanto tempo?</summary><p>O guia ensina a congelar cru, embalar e anotar a data de cada lote. O tempo depende da higiene, do recheio e do seu freezer.</p></details>
+ <details><summary>É curso em vídeo?</summary><p>Não. É um guia digital ilustrado em PDF, para ler no celular ou imprimir.</p></details>
  <details><summary>Tem mensalidade?</summary><p>Não. É pagamento único de R$ 9,90.</p></details>
+ <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia para pedir o reembolso.</p></details>
 </div></section>
 
 <section class="fim"><div class="wrap">
  <h2>A primeira fornada que sai inteira do forno começa hoje</h2>
  <p class="s" style="margin:0 auto 24px">40 receitas para assar e congelar, por R$ 9,90.</p>
- <a class="btn" href="#oferta">Quero as 40 receitas</a>
+ <a class="btn" href="#oferta">Ver a oferta</a>
 </div></section>
 
-<footer>Material de estudo independente com receitas caseiras. Os valores da calculadora são exemplos, não promessa de resultado.</footer>
+<footer>Material de estudo independente com receitas caseiras. Os valores da calculadora são exemplos, não promessa de resultado.<br>[CONFIRMAR: links de termos de uso e política de privacidade]</footer>
 
-<div class="sticky"><div><b>R$ 9,90</b><br><span style="font-size:13px;color:#6b4a3a">40 receitas</span></div><a class="btn" href="#oferta">Quero as receitas</a></div>
+<div class="sticky"><div><b>R$ 9,90</b><br><span style="font-size:13px;color:#6b4a3a">40 receitas</span></div><a class="btn" href="#oferta">Ver a oferta</a></div>
 <div class="lb" id="lb"><img alt=""></div>
 
 <script>
